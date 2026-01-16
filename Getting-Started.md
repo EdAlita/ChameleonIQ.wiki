@@ -1,6 +1,6 @@
 # What You Need
 
-* Need at least Python 3.12 
+* Need at least Python 3.11 
 * Scanner resolution, time and Concentrations
 * Nifty image of your PET reconstruction
 
