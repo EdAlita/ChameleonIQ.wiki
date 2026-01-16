@@ -451,7 +451,7 @@ Smaller voxels (higher resolution) will:
 
 ### Quick Start Commands
 
-Check [Usage](../documentation/USAGE.md) for a complete explanation of the commands
+Check [Usage](https://github.com/EdAlita/ChameleonIQ/wiki/Usage) for a complete explanation of the commands
 
 **Ready to revolutionize your medical imaging quality assurance? The ChameleonIQ's configurable approach ensures accurate results for any scanner, any protocol, any phantom setup!**
 
