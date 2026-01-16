@@ -2,8 +2,6 @@
 
 ## nema_quant
 
-### Excecution
-
 To excecute `chameleoniq_quant`, provide the necesary paths and configurations settings through command line arguments:
 
 **Required**
@@ -39,8 +37,6 @@ chameleoniq_quant path/to/nitftii_file.nii \
 ```
 
 ## chameleoniq_quant_iter
-
-### Excecution
 
 To excecute `chameleoniq_iter`, provide the necesary paths and configurations settings through command line arguments:
 
