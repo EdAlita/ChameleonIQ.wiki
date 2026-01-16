@@ -1,4 +1,3 @@
-# 📘 ChameleonIQ Wiki
 ---
 ## [🏠 Home](https://github.com/EdAlita/ChameleonIQ/wiki)
 ---
