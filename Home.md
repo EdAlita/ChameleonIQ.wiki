@@ -30,7 +30,7 @@ This project is a Python-based tool for the automated analysis of PET image qual
 # Quick Links Section:
 
 * [⚡ Quick Start in 5 minutes](https://github.com/EdAlita/ChameleonIQ/wiki/Getting-Started#5-minute-quickstart)
-* [📖 Installation Guide](https://github.com/EdAlita/ChameleonIQ/wiki/Instalation)
+* [📖 Installation Guide](https://github.com/EdAlita/ChameleonIQ/wiki/Installation)
 * [🎯 First Analysis Tutorial](https://github.com/EdAlita/ChameleonIQ/wiki/Getting-Started#your-first-analysis)
 * [💬 FAQ](https://github.com/EdAlita/ChameleonIQ/wiki/FAQ)
 
