@@ -7,5 +7,6 @@
 * [🔬 How It Works](https://github.com/EdAlita/ChameleonIQ/wiki/How-it-works)
 * [🐛 Troubleshooting](https://github.com/EdAlita/ChameleonIQ/wiki/Troubleshooting)
 * [👥 Contributing](https://github.com/EdAlita/ChameleonIQ/wiki/Contributing)
+* [🏗️ Architecture](https://github.com/EdAlita/ChameleonIQ/wiki/Architecture)
 * [📝 Changelog](https://github.com/EdAlita/ChameleonIQ/wiki/Changelog)
 
