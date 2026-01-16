@@ -28,3 +28,5 @@ Installing ChameleonIQ will add several new commands to your terminal. These com
 Note that these commands simply execute python scripts. If you installed nema_analysis_tool in a virtual enviroment, this eviroment must be activated when executing the commands. You can see what scripts/functions are executed by checking the project.scripts in the [pyproject.toml](https://github.com/EdAlita/ChameleonIQ/blob/main/pyproject.toml) file.
 
 All ChameleonIQ commands have a `-h` option which gives information on how to use them.
+
+[Return Home](https://github.com/EdAlita/ChameleonIQ/wiki)
