@@ -3,7 +3,8 @@
 </p>
 
 # ChameleonIQ: Nema-aware Image Quality Tool for Python
-### This project is a Python-based tool for the automated analysis of PET image quality based on the NEMA NU 2-2018 standard, specifically focusing on Section 7.4.1.
+
+This project is a Python-based tool for the automated analysis of PET image quality based on the NEMA NU 2-2018 standard, specifically focusing on Section 7.4.1.
 
 <p align="center">
   <a href="https://github.com/EdAlita/nema_analysis_tool/actions/workflows/tests.yml">
@@ -27,3 +28,27 @@
 </p>
 
 # Quick Links Section:
+
+* [⚡ Quick Start in 5 minutes](https://github.com/EdAlita/ChameleonIQ/wiki/Getting-Started#5-minute-quickstart)
+* [📖 Installation Guide](https://github.com/EdAlita/ChameleonIQ/wiki/Instalation)
+* [🎯 First Analysis Tutorial](https://github.com/EdAlita/ChameleonIQ/wiki/Getting-Started#your-first-analysis)
+* [💬 FAQ](https://github.com/EdAlita/ChameleonIQ/wiki/FAQ)
+
+# Feature Highlights (con iconos):
+
+✅ NEMA NU 2-2018 compliant
+
+✅ Automated ROI detection
+
+✅ Professional PDF reports
+
+✅ Configurable for any scanner
+
+# Latest Updates
+
+For the most recent releases, see: 
+
+### [Recent highlights](https://github.com/EdAlita/ChameleonIQ/releases)
+
+* v1.0.0 - Latest Estable Release of ChameleonIQ
+
