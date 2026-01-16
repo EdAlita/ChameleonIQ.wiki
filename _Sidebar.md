@@ -5,4 +5,7 @@
 * [📖 Usage Guide](https://github.com/EdAlita/ChameleonIQ/wiki/Usage)
 * [⚙️ Configuration](https://github.com/EdAlita/ChameleonIQ/wiki/Configuration)
 * [🔬 How It Works](https://github.com/EdAlita/ChameleonIQ/wiki/How-it-works)
+* [🐛 Troubleshooting](https://github.com/EdAlita/ChameleonIQ/wiki/Troubleshooting)
+* [👥 Contributing](https://github.com/EdAlita/ChameleonIQ/wiki/Contributing)
+* [📝 Changelog](https://github.com/EdAlita/ChameleonIQ/wiki/Changelog)
 
