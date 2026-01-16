@@ -3,6 +3,15 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [v1.0.5](https://github.com/EdAlita/nema_analysis_tool/compare/v1.0.0...v1.0.5) - 2026-01-16
+
+### Commits
+- docs(CHANGELOG.md): Creation of changes in latest versio ([24a4ade](https://github.com/EdAlita/nema_analysis_tool/commit/24a4ade3c41db550ee16ace4602c1663731281ed))
+- Add pull request template for contributions ([7eca0a9](https://github.com/EdAlita/nema_analysis_tool/commit/7eca0a9f7abd33a273511eebcdf741133402783d))
+- fix(package-info): Update project version to 1.0.0 ([e367de3](https://github.com/EdAlita/nema_analysis_tool/commit/e367de3b43e98ef2a8e64b209d3077cc4e447ced))
+- docs(banner): adding banner ([6cd1ef3](https://github.com/EdAlita/nema_analysis_tool/commit/6cd1ef30ea7021ef112b17e7ae89e6fdce11b670))
+
+
 ## [v1.0.0](https://github.com/EdAlita/nema_analysis_tool/compare/v0.2.1...v1.0.0) - 2026-01-14
 
 ### Commits
