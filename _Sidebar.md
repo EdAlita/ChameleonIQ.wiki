@@ -9,5 +9,6 @@
 ### [🐛 Troubleshooting](https://github.com/EdAlita/ChameleonIQ/wiki/Troubleshooting)
 ### [👥 Contributing](https://github.com/EdAlita/ChameleonIQ/wiki/Contributing)
 ### [🏗️ Architecture](https://github.com/EdAlita/ChameleonIQ/wiki/Architecture)
+### [🔜 Future Work](https://github.com/EdAlita/ChameleonIQ/wiki/Future-Work)
 ### [📝 Changelog](https://github.com/EdAlita/ChameleonIQ/wiki/Changelog)
 
