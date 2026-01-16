@@ -460,3 +460,5 @@ Check [Usage](https://github.com/EdAlita/ChameleonIQ/wiki/Usage) for a complete 
 ---
 
 *This tool implements the NEMA NU 2-2018 standard with scientific rigor while providing unprecedented flexibility through comprehensive configuration management. Whether you're conducting routine quality assurance with standard protocols or advanced research with custom setups, the configurable analysis ensures consistent, reliable, and traceable results tailored to your specific requirements.*
+
+[Return Home](https://github.com/EdAlita/ChameleonIQ/wiki)
