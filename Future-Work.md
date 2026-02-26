@@ -17,6 +17,7 @@ This page outlines ongoing work and future changes planned for the repository.
 - Idea: Automatic generation of XML and YAML configuration file.
 - Idea: Implementation of Small Animal NEMA.
 - Idea: Automatic Sphere Center integration.
+
 [- Idea: … ]: #
 [- Research: … ]: #
 
